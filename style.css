@@ -316,6 +316,48 @@ main {
   margin-top: 0;
 }
 
+.choir-guide-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.choir-guide-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.choir-guide-toggle-prompt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--accent);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  white-space: normal;
+  text-align: right;
+}
+
+.choir-guide-toggle-icon {
+  flex-shrink: 0;
+}
+
+.choir-guide-toggle:hover .choir-guide-toggle-prompt {
+  color: var(--dark);
+}
+
 .choir-table-wrapper {
   overflow-x: auto;
   border: 1px solid rgba(14, 214, 189, 0.3);
